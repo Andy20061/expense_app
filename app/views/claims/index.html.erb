@@ -1,0 +1,26 @@
+<h1>Claims — <%= current_user.society.name %></h1>
+<p>Budget: <%= number_to_currency(current_user.society.budget) %></p>
+<p><%= link_to "New Claim", new_claim_path %></p>
+
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+  <thead><tr><th>Title</th><th>Amount</th><th>Status</th><th>Claimant</th><th>Actions</th></tr></thead>
+  <tbody>
+    <% @claims.each do |c| %>
+      <tr>
+        <td><%= link_to c.title, claim_path(c) %></td>
+        <td><%= number_to_currency(c.amount) %></td>
+        <td><%= c.status %></td>
+        <td><%= c.user.email %></td>
+        <td>
+          <% if current_user.officer? && (c.submitted? || c.revised?) %>
+            <%= button_to "Approve", approve_claim_path(c), method: :post %>
+            <%= button_to "Reject",  reject_claim_path(c),  method: :post %>
+          <% end %>
+          <% if c.user_id == current_user.id && c.rejected? %>
+            <%= button_to "Revise", revise_claim_path(c), method: :post %>
+          <% end %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>

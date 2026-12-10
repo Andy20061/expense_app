@@ -1,0 +1,70 @@
+{
+  "simplecov_history": {
+    "format_version": 1,
+    "entries": [
+      {
+        "created_at": "2026-12-10T15:32:38Z",
+        "branch": "feature/schema",
+        "commit": "f1b2f2dda35198fbf1b755299bffce42442e034f",
+        "totals": {
+          "line": 89.74
+        },
+        "groups": {
+          "Controllers": {
+            "line": 88.4
+          },
+          "Helpers": {
+            "line": 100.0
+          },
+          "Jobs": {
+            "line": 0.0
+          },
+          "Mailers": {
+            "line": 0.0
+          },
+          "Models": {
+            "line": 100.0
+          }
+        },
+        "files": {
+          "app/controllers/application_controller.rb": {
+            "line": 100.0
+          },
+          "app/controllers/claims_controller.rb": {
+            "line": 79.48
+          },
+          "app/controllers/sessions_controller.rb": {
+            "line": 100.0
+          },
+          "app/helpers/application_helper.rb": {
+            "line": 100.0
+          },
+          "app/helpers/claims_helper.rb": {
+            "line": 100.0
+          },
+          "app/helpers/sessions_helper.rb": {
+            "line": 100.0
+          },
+          "app/jobs/application_job.rb": {
+            "line": 0.0
+          },
+          "app/mailers/application_mailer.rb": {
+            "line": 0.0
+          },
+          "app/models/application_record.rb": {
+            "line": 100.0
+          },
+          "app/models/claim.rb": {
+            "line": 100.0
+          },
+          "app/models/society.rb": {
+            "line": 100.0
+          },
+          "app/models/user.rb": {
+            "line": 100.0
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+<h1><%= @claim.title %></h1>
+<p>Amount: <%= number_to_currency(@claim.amount) %></p>
+<p>Status: <%= @claim.status %></p>
+<p>Claimant: <%= @claim.user.email %></p>
+<p>Receipt: <%= @claim.receipt.presence || "—" %></p>
+<p><%= link_to "Back", claims_path %></p>
