@@ -101,3 +101,8 @@ Pin Ruby via `.ruby-version` (already committed). The CI workflow uses `ruby/set
 git clone https://github.com/Andy20061/Expense_app.git
 cd Expense_app
 bundle install
+
+---
+
+### Demo Video
+- https://www.youtube.com/watch?v=OHIJYBQClxU
