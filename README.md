@@ -87,6 +87,9 @@ Pin Ruby via `.ruby-version` (already committed). The CI workflow uses `ruby/set
 
 ---
 
+## Demo Video
+- https://www.youtube.com/watch?v=OHIJYBQClxU
+---
 ## Setup
 
 ### Prerequisites
@@ -104,5 +107,4 @@ bundle install
 
 ---
 
-### Demo Video
-- https://www.youtube.com/watch?v=OHIJYBQClxU
+
